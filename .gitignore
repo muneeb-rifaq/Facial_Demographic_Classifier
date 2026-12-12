@@ -1,0 +1,4 @@
+# Ignore specific folders (use a trailing slash)
+__pycache__/
+extra_tests/
+old_files/

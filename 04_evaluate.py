@@ -73,6 +73,8 @@ def load_checkpoint(task, race, aug, seed, num_classes):
 
 def eval_clean(model, task, race, num_classes, run_label):
     n_label = f'{EVAL_SAMPLE_SIZE} imgs' if EVAL_SAMPLE_SIZE else 'all imgs'
+    ''
+    ''
     _status(f'{run_label} → clean test set ({n_label})...')
     ds = FairFaceDataset(race=race, split='test', task=task,
                          transform=get_eval_transform())

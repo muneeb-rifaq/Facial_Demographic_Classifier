@@ -1,0 +1,15 @@
+# Install PyTorch first if you have an NVIDIA GPU, using the command from
+# https://pytorch.org/get-started/locally/ (pick your CUDA version).
+# Otherwise the lines below install the CPU-only build.
+torch
+torchvision
+
+imagecorruptions
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib
+seaborn
+tqdm
+gdown
